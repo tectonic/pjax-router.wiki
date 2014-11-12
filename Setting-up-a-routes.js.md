@@ -7,7 +7,7 @@ Bundling all your code together probably isn't the best idea. Route management c
   var route = Tectonic.Pjax.Router;
   
   route.get('users/create', MyApp.Users.form);
-  route.post('users', MyApp.Users.create);
+  route.post('users', MyApp.Users.created);
 })();
 ```
 
