@@ -11,4 +11,4 @@ Bundling all your code together probably isn't the best idea. Route management c
 })();
 ```
 
-Here you can see we're defining two new routes that will respond to GET /users/ and POST /users/ and execute the required handlers. In this use-case, we may want to setup maybe an email uniqueness check for the form (GET /users/create/), or maybe store some user information after a user is created. In either case, it's now very easy to setup these custom handlers for specific routes using PJAX.
+Here you can see we're defining two new routes that will respond to GET /users/create/ and POST /users/ and execute the required handlers. In this use-case, we may want to setup maybe an email uniqueness check for the form (GET /users/create/), or maybe store some user information after a user is created. In either case, it's now very easy to setup these custom handlers for specific routes using PJAX.
