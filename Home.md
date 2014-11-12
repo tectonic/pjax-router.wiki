@@ -1,1 +1,3 @@
-Welcome to the pjax-router wiki!
+## Menu
+
+* [Examples](Examples)
