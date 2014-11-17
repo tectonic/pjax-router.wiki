@@ -1,3 +1,5 @@
+* [Home]()
+
 ### Examples
 
 * [Setting up a route.js file](Setting-up-a-routes.js)
